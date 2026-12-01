@@ -86,9 +86,9 @@ dependencies = [
 
 [[package]]
 name = "bitcoinkernel"
-version = "0.3.0"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "202e7d3409ef1457abbe72404cfb3f43a104980313cc685e45cfe0366048618d"
+checksum = "998431c4dbcccf0a6736e7a7729c4bf6ada90ef93bdc41ee46ba7c9e72da7972"
 dependencies = [
  "libbitcoinkernel-sys",
 ]
@@ -144,15 +144,15 @@ checksum = "3011d1213f159867b13cfd6ac92d2cd5f1345762c63be3554e84092d85a50bbd"
 
 [[package]]
 name = "hintsfile"
-version = "0.1.1"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "554a58f64ca02ec89bb21ae10f675092647b94c7f8c846efef11c28633b5092b"
+checksum = "0e8fa0fc6da2bbed4cc9db8a008a7e5c46e8fce5ffe36a5eff97aa4dff568846"
 
 [[package]]
 name = "libbitcoinkernel-sys"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ccee819dc48af6ce3fb213e6f93bae7a7231cd0689b0435afd86ab167cad5321"
+checksum = "345d18a1ce19a1becfcaaa066e3a60e9c7813ef5c23ea8c20704ca4ba1a46339"
 dependencies = [
  "cc",
 ]
